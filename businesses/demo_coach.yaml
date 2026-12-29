@@ -1,0 +1,59 @@
+# DEMO business. It is made up. It exists to prove the same engine runs a different business.
+id: demo-coach
+name: Demo Career Coaching
+about: A made-up coach who helps working professionals change jobs.
+tone: Warm, calm and encouraging.
+human_name: the coach
+
+faqs:
+  - id: program
+    question: What is the program?
+    answer: An 8-week one-to-one program with one call every week.
+  - id: price
+    question: What does it cost?
+    answer: The full program costs ₹30,000.
+  - id: guarantee
+    question: Do you guarantee a job?
+    answer: No. We help with direction, CV and interviews, but we do not guarantee a job.
+
+questions:
+  - id: goal
+    ask: What career change do they want?
+  - id: experience
+    ask: How many years have they worked?
+  - id: timeline
+    ask: How soon do they want to make the change?
+  - id: budget
+    ask: Are they comfortable with the program price?
+
+fit_rules:
+  good_fit:
+    - They have at least 1 year of work experience.
+    - They want to change jobs or career.
+    - They are comfortable with ₹30,000.
+  not_fit:
+    - They are a student with no work experience.
+    - They only want a guaranteed job placement.
+
+handoff_when:
+  - id: discount
+    when: They ask for a discount, a special price or instalments.
+  - id: complaint
+    when: They complain or are upset.
+  - id: human
+    when: They ask to talk to a person.
+  - id: wellbeing
+    when: They mention serious distress, a health problem or a crisis.
+
+# When the human can take calls. A day that is not listed is closed.
+booking:
+  timezone: Asia/Kolkata
+  minutes: 30        # length of a call
+  gap_minutes: 10    # free time between two calls
+  notice_hours: 3    # never offer a call sooner than this
+  days_ahead: 14
+  reminder_hours: [24, 1]  # email reminders, in hours before the call
+  hours:
+    mon: ["18:00-21:00"]
+    wed: ["18:00-21:00"]
+    sat: ["10:00-14:00"]

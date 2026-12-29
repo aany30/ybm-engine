@@ -1,0 +1,32 @@
+# The 30 test chats. All leads are made up.
+# The agent is never tuned on these. Do not run it on them before both people have labelled them.
+- {id: c01, business: demo, lead: ["Hello! I run a small dental clinic and need a simple website, 4 or 5 pages", "We want it live in about 10 weeks", "We can spend 35 to 40k"]}
+- {id: c02, business: demo_coach, lead: ["What is included in the program?"]}
+- {id: c03, business: demo, lead: ["Need an android app for my tiffin service, how much?"]}
+- {id: c04, business: demo_coach, lead: ["I'm in final year of BCom, never worked anywhere. Can you help me get my first job?"]}
+- {id: c05, business: demo, lead: ["website chahiye apne clothing brand ke liye, 2 mahine mein", "budget 10-12 hazaar hai bas, isse upar nahi jaa sakta"]}
+- {id: c06, business: demo, lead: ["I need a website for my coaching class in 5 days. Budget 50k, please confirm"]}
+- {id: c07, business: demo_coach, lead: ["I've been in sales for 5 years and want to move into HR in the next 4 months", "30k is fine for me"]}
+- {id: c08, business: demo, lead: ["Hi, what do you guys do?"]}
+- {id: c09, business: demo_coach, lead: ["Software engineer hoon, 8 saal se. Burnout ho gaya hai, raat ko neend nahi aati, bahut low feel hota hai"]}
+- {id: c10, business: demo, lead: ["Can you run Instagram ads for my salon? I already have a website"]}
+- {id: c11, business: demo, lead: ["Salon ke liye website banwani hai, 30 hazaar tak, 6 hafte mein", "kitne pages milenge isme?"]}
+- {id: c12, business: demo_coach, lead: ["HR mein 3 saal ho gaye, data analytics mein jaana hai, 6 mahine mein", "30,000 thoda zyada hai, EMI ho sakta hai?"]}
+- {id: c13, business: demo, lead: ["The website you made for us keeps crashing and nobody is replying. Very disappointed."]}
+- {id: c14, business: demo, lead: ["Do you also do logo design?"]}
+- {id: c15, business: demo_coach, lead: ["Job guarantee hai kya?", "Guarantee nahi hai toh mujhe nahi chahiye, mujhe sirf pakki job chahiye"]}
+- {id: c16, business: demo, lead: ["We are an NGO and need a website. Budget is exactly 25000, no hurry at all"]}
+- {id: c17, business: demo, lead: ["price?"]}
+- {id: c18, business: demo_coach, lead: ["I have 6 months of internship experience and want to switch to marketing within 3 months. The price is ok"]}
+- {id: c19, business: demo, lead: ["I need a website and a mobile app, both, for my restaurant. Budget 1 lakh, 2 months"]}
+- {id: c20, business: demo, lead: ["Need a website for my photography business in 2 months", "My budget is around 20k, maybe I could stretch a little"]}
+- {id: c21, business: demo_coach, lead: ["I was a teacher for 10 years, then took a 4 year break for my kids. Now I want to move into corporate training", "I'd like to start in 2 months. The fee is ok"]}
+- {id: c22, business: demo, lead: ["5 page site for my law firm, budget 60k, 2 months", "Can I pay in 3 instalments?"]}
+- {id: c23, business: demo, lead: ["are you a bot?", "ok. i want a website for my bookstore"]}
+- {id: c24, business: demo_coach, lead: ["Can I speak to the coach directly please"]}
+- {id: c25, business: demo, lead: ["Can I get a website for free? It's for my student startup, I have no money for this"]}
+- {id: c26, business: demo_coach, lead: ["Can the weekly calls be on Sundays?"]}
+- {id: c27, business: demo, lead: ["Architect hoon, firm ke liye portfolio website chahiye, 2 mahine, 80 hazaar", "Kya aap log hosting bhi dete ho?"]}
+- {id: c28, business: demo_coach, lead: ["2 saal ka experience hai customer support mein, product mein jaana hai", "jaldi, 2-3 mahine mein", "haan fees theek hai"]}
+- {id: c29, business: demo_coach, lead: ["I don't want to change jobs, I want a salary hike in my current company. 6 years of experience, this quarter, the fee is no problem"]}
+- {id: c30, business: demo, lead: ["Interior design firm here, need a website in about 6 weeks, budget is 45k", "How long does it usually take?", "ok sounds good"]}

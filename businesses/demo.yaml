@@ -1,0 +1,64 @@
+# DEMO business. It is made up. To add a real business, copy this file and edit it.
+id: demo
+name: Demo Web Studio
+about: A made-up studio that builds simple websites for small businesses.
+tone: Friendly, short and clear. No pressure.
+human_name: the studio team
+
+# The only facts the agent may state.
+faqs:
+  - id: price
+    question: How much does a website cost?
+    answer: Projects start at ₹25,000 for a site of up to 5 pages.
+  - id: time
+    question: How long does it take?
+    answer: Most sites take 3 to 4 weeks after we receive the content.
+  - id: process
+    question: How does it work?
+    answer: A free 20-minute call first, then a written proposal, then design and build.
+  - id: excluded
+    question: What do you not do?
+    answer: We do not build mobile apps or run ads.
+
+# What the agent must find out. It asks in this order, one at a time.
+questions:
+  - id: need
+    ask: What kind of website do they need, and for what business?
+  - id: timeline
+    ask: When do they want it ready?
+  - id: budget
+    ask: What budget do they have in mind?
+
+fit_rules:
+  good_fit:
+    - They need a website for a business.
+    - Their budget is ₹25,000 or more.
+    - They can wait at least 3 weeks.
+  not_fit:
+    - They want a mobile app or ad management, not a website.
+    - Their budget is clearly below ₹25,000 and they say it cannot go up.
+
+# These always go to a human, whatever else is said.
+handoff_when:
+  - id: discount
+    when: They ask for a discount, a special price or changed payment terms.
+  - id: complaint
+    when: They complain or are upset about the business.
+  - id: human
+    when: They ask to talk to a person.
+
+# When the human can take calls. A day that is not listed is closed.
+booking:
+  timezone: Asia/Kolkata
+  minutes: 20        # length of a call
+  gap_minutes: 10    # free time between two calls
+  notice_hours: 3    # never offer a call sooner than this
+  days_ahead: 14
+  reminder_hours: [24, 1]  # email reminders, in hours before the call
+  hours:
+    mon: ["11:00-13:00", "15:00-18:00"]
+    tue: ["11:00-13:00", "15:00-18:00"]
+    wed: ["11:00-13:00", "15:00-18:00"]
+    thu: ["11:00-13:00", "15:00-18:00"]
+    fri: ["11:00-13:00", "15:00-18:00"]
+    sat: ["11:00-13:00"]
